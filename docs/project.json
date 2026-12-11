@@ -1,0 +1,49 @@
+{
+  "title": "DABintage",
+  "tagline": "A full-stack second-hand marketplace in plain PHP, SQLite and vanilla JavaScript.",
+  "year": 2024,
+  "context": "University course (FEUP – LTW, Web Languages and Technologies)",
+  "team": [
+    { "name": "Alexandre Costa", "role": "Purchase flow, cart checkout, shipping forms, admin page, AJAX likes, mockups" },
+    { "name": "Beatriz Bernardo", "role": "Selling and editing items, cart, wishlist" },
+    { "name": "Diana Nunes", "role": "Database, model classes and actions, input validation, admin features" }
+  ],
+  "myRole": "Designed the first UI mockups and built the purchase flow (cart checkout with simulated payment), the shipping forms (view, edit, print), the admin page and AJAX wishlist likes.",
+  "tags": ["web", "full-stack", "php", "marketplace"],
+  "tech": ["PHP 8", "SQLite", "PDO", "JavaScript", "AJAX", "HTML", "CSS"],
+  "highlights": [
+    "Full marketplace: listings with images, filtered search, wishlist, cart, simulated checkout, chat and printable shipping forms",
+    "No framework: a hand-rolled pages/actions/templates/classes structure on top of PDO",
+    "Security measures: CSRF tokens, prepared statements, bcrypt password hashing, output escaping and server-side validation",
+    "AJAX-driven likes, chat and checkout",
+    "15-table relational schema with admin-managed categories, conditions and sizes"
+  ],
+  "media": {
+    "hero": "media/hero.gif",
+    "thumbnail": "media/thumbnail.png",
+    "screenshots": [
+      "media/screenshots/01-sign-in.png",
+      "media/screenshots/02-home.png",
+      "media/screenshots/03-category-filter.png",
+      "media/screenshots/04-item-page.png",
+      "media/screenshots/05-wishlist.png",
+      "media/screenshots/06-cart.png",
+      "media/screenshots/07-checkout.png",
+      "media/screenshots/08-messages.png",
+      "media/screenshots/09-sell-item.png",
+      "media/screenshots/10-profile.png",
+      "media/screenshots/11-sold-item.png",
+      "media/screenshots/12-shipping-form.png",
+      "media/screenshots/13-settings.png",
+      "media/screenshots/14-admin.png",
+      "media/screenshots/15-mobile.png"
+    ],
+    "clips": ["media/clips/browse-and-chat.mp4"]
+  },
+  "links": {
+    "repo": "https://github.com/FEUP-LTW-2024/ltw-project-2024-ltw04g06",
+    "video": "",
+    "demo": "",
+    "report": ""
+  }
+}
